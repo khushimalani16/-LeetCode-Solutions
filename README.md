@@ -20,6 +20,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
+| [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 ## Math
 |  |
 | ------- |
@@ -35,4 +36,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
