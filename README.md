@@ -32,6 +32,7 @@ My LeetCode solutions in C++
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3908-valid-digit-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3908-valid-digit-number) |
 | [3945-digit-frequency-score](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Hash Table
