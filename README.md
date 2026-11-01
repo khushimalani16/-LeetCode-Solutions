@@ -28,6 +28,7 @@ My LeetCode solutions in C++
 | [0009-palindrome-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0009-palindrome-number) |
 | [0258-add-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -57,6 +58,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
 |  |
 | ------- |
@@ -65,4 +67,5 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 <!---LeetCode Topics End-->
