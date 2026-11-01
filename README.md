@@ -29,10 +29,12 @@ My LeetCode solutions in C++
 | [0258-add-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [3945-digit-frequency-score](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Hash Table
 |  |
 | ------- |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [3945-digit-frequency-score](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Counting
 |  |
 | ------- |
