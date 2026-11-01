@@ -8,6 +8,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0704-binary-search](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0704-binary-search) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Binary Search
 |  |
 | ------- |
@@ -16,4 +17,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
+## Math
+|  |
+| ------- |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 <!---LeetCode Topics End-->
