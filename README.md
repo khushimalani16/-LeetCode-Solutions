@@ -6,6 +6,7 @@ My LeetCode solutions in C++
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0485-max-consecutive-ones](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
@@ -55,6 +56,7 @@ My LeetCode solutions in C++
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0344-reverse-string) |
 | [1903-largest-odd-number-in-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
@@ -89,4 +91,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
