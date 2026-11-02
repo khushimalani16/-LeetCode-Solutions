@@ -36,6 +36,7 @@ My LeetCode solutions in C++
 | [0509-fibonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1903-largest-odd-number-in-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3908-valid-digit-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3908-valid-digit-number) |
@@ -55,6 +56,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 ## Simulation
 |  |
 | ------- |
@@ -82,4 +84,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0069-sqrtx) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
