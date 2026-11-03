@@ -35,6 +35,7 @@ My LeetCode solutions in C++
 | [0088-merge-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0344-reverse-string) |
 ## Math
@@ -45,6 +46,7 @@ My LeetCode solutions in C++
 | [0066-plus-one](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0441-arranging-coins](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0441-arranging-coins) |
@@ -63,6 +65,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
@@ -138,4 +141,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
