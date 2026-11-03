@@ -10,6 +10,7 @@ My LeetCode solutions in C++
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0189-rotate-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -27,6 +28,7 @@ My LeetCode solutions in C++
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0344-reverse-string) |
 ## Math
 |  |
