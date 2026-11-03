@@ -9,6 +9,7 @@ My LeetCode solutions in C++
 | [0014-longest-common-prefix](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0283-move-zeroes) |
@@ -55,12 +56,14 @@ My LeetCode solutions in C++
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3945-digit-frequency-score](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## String
 |  |
@@ -116,5 +119,14 @@ My LeetCode solutions in C++
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
