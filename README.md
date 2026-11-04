@@ -21,6 +21,7 @@ My LeetCode solutions in C++
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
+| [1929-concatenation-of-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 ## Binary Search
 |  |
@@ -91,6 +92,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0258-add-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1518-water-bottles](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1518-water-bottles) |
+| [1929-concatenation-of-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [3959-check-good-integer](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Number Theory
 |  |
