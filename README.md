@@ -7,6 +7,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0014-longest-common-prefix) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0066-plus-one) |
@@ -36,6 +37,7 @@ My LeetCode solutions in C++
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
