@@ -5,35 +5,106 @@ public:
         int m = matrix.size();
         int n = matrix[0].size();
 
-        vector<bool>rows(m,0);
-        vector<bool>cols(n,0);
-        
-        // Record every row and column that contains an original zero.
+        int col0=1;
         for(int i=0;i<m;i++){
             for(int j=0;j<n;j++){
-                // A zero marks both its row and its column.
                 if(matrix[i][j]==0){
-                    rows[i]=1;
-                    cols[j]=1;
+                    matrix[i][0]=0;
+                    if(j!=0)
+                    matrix[0][j]=0;
+                    else
+                    col0=0;
                 }
+                
+
+            }
+        }
+
+        for(int i=1;i<m;i++){
+            for(int j=1;j<n;j++){
+                
+                if(matrix[i][j]!=0){
+                    if(matrix[i][0]==0||matrix[0][j]==0){
+                        matrix[i][j]=0;
+                    }
+                }
+                
             }
         }
 
 
-        // Apply the stored row and column markers to the matrix.
-        for(int i=0;i<m;i++){
-            for(int j=0;j<n;j++){
-                // A cell becomes zero when its row or column was marked.
-                if(rows[i] || cols[j]){
-                    matrix[i][j]=0;
-                }
-            }
+        if(matrix[0][0]==0){
+            for(int j=0;j<n;j++)
+            matrix[0][j]=0;
         }
 
-
-       
+        if(col0==0){
+            for(int i=0;i<m;i++)
+            matrix[i][0]=0;
+        }
+        
     }
 };
+
+// Complexity Analysis
+// Time Complexity: O(m * n), because the matrix is scanned a constant number of times.
+
+// Space Complexity: O(1), because only a few Boolean variables are stored outside the matrix.
+
+
+// Optimal Approach
+// The marker arrays can be replaced by storage already available inside the matrix. The first cell of each row can mark whether that row must become zero, and the first cell of each column can mark whether that column must become zero.
+
+// The first row and first column need special care because they are also used as marker storage. Their original zero status is saved before marking begins. After the inner cells are updated from the markers, the saved status decides whether the first row and first column should be cleared.
+
+// Steps:
+// 1.phele traverse the matrix and jaha bhi 0 aaye uska row colum zero karo
+// 2.oth row and oth col ko chod ke jite bhi ele hai unka row col marked hai kya check karke unhe 0 karo
+// 3.then gofor the sabse upar wali row check if it is marked toh usse 0 karo
+// 4.then go for the oth col agar col0 marked hai toh usse bhi 0 kaedo
+
+
+
+
+// Better Approach
+// Instead of storing every original value, only the rows and columns that must become zero need to be remembered. A row marker array records which rows contain an original zero, and a column marker array records the same information for columns.
+
+// After those markers are built, each cell can be updated by checking whether its row or column was marked. This avoids repeated row and column clearing, so the time improves while extra space is reduced to the marker arrays.
+
+
+//         int m = matrix.size();
+//         int n = matrix[0].size();
+
+//         vector<bool>rows(m,0);
+//         vector<bool>cols(n,0);
+        
+//         // Record every row and column that contains an original zero.
+//         for(int i=0;i<m;i++){
+//             for(int j=0;j<n;j++){
+//                 // A zero marks both its row and its column.
+//                 if(matrix[i][j]==0){
+//                     rows[i]=1;
+//                     cols[j]=1;
+//                 }
+//             }
+//         }
+
+
+//         // Apply the stored row and column markers to the matrix.
+//         for(int i=0;i<m;i++){
+//             for(int j=0;j<n;j++){
+//                 // A cell becomes zero when its row or column was marked.
+//                 if(rows[i] || cols[j]){
+//                     matrix[i][j]=0;
+//                 }
+//             }
+//         }
+
+// Complexity Analysis
+// Time Complexity: O(m * n), because the matrix is scanned once to build markers and once to apply them.
+
+// Space Complexity: O(m + n), because one row marker array and one column marker array are stored.
+
 
 
 
