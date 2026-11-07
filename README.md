@@ -10,6 +10,7 @@ My LeetCode solutions in C++
 | [0026-remove-duplicates-from-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0048-rotate-image](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0088-merge-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
@@ -51,6 +52,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0007-reverse-integer](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0189-rotate-array) |
@@ -167,6 +169,7 @@ My LeetCode solutions in C++
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [1672-richest-customer-wealth](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1672-richest-customer-wealth) |
 ## Euclidean Algorithm
