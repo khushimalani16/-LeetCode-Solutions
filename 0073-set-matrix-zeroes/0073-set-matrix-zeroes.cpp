@@ -6,12 +6,13 @@ public:
         int n = matrix[0].size();
 
         int col0=1;
+        // Step 1: Mark rows and columns
         for(int i=0;i<m;i++){
             for(int j=0;j<n;j++){
                 if(matrix[i][j]==0){
-                    matrix[i][0]=0;
+                    matrix[i][0]=0; //row i ko mark kro
                     if(j!=0)
-                    matrix[0][j]=0;
+                    matrix[0][j]=0; //col j ko mark kro
                     else
                     col0=0;
                 }
@@ -19,7 +20,7 @@ public:
 
             }
         }
-
+        // Step 2: Update inner matrix
         for(int i=1;i<m;i++){
             for(int j=1;j<n;j++){
                 
@@ -32,17 +33,17 @@ public:
             }
         }
 
-
+         // Step 3: Update first row
         if(matrix[0][0]==0){
             for(int j=0;j<n;j++)
             matrix[0][j]=0;
         }
-
+         // Step 4: Update first column
         if(col0==0){
             for(int i=0;i<m;i++)
             matrix[i][0]=0;
         }
-        
+
     }
 };
 
@@ -55,7 +56,7 @@ public:
 // Optimal Approach
 // The marker arrays can be replaced by storage already available inside the matrix. The first cell of each row can mark whether that row must become zero, and the first cell of each column can mark whether that column must become zero.
 
-// The first row and first column need special care because they are also used as marker storage. Their original zero status is saved before marking begins. After the inner cells are updated from the markers, the saved status decides whether the first row and first column should be cleared.
+// The first row and first column are reused as marker storage. matrix[0][0] represents whether the first row must become zero, while a separate variable col0 stores whether the first column must become zero. Both are handled separately to avoid ambiguity.
 
 // Steps:
 // 1.phele traverse the matrix and jaha bhi 0 aaye uska row colum zero karo
@@ -167,3 +168,10 @@ public:
         //         }
         //     }
         // }
+
+//         reason why its not applicable
+//         Reason:
+// - Original matrix mein -1 already ho sakta hai.
+// - Second traversal original -1 ko bhi zero bana degi.
+// - i aur j ko inner loops mein modify karna outer traversal ko disturb karta hai.
+// - j = n hone par matrix[i][j] out of bounds ho sakta hai.
