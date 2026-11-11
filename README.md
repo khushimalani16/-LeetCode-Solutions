@@ -19,6 +19,7 @@ My LeetCode solutions in C++
 | [0217-contains-duplicate](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0349-intersection-of-two-arrays](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0704-binary-search) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -33,6 +34,7 @@ My LeetCode solutions in C++
 | [0035-search-insert-position](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0704-binary-search) |
@@ -47,6 +49,7 @@ My LeetCode solutions in C++
 | [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0344-reverse-string) |
+| [0349-intersection-of-two-arrays](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 ## Math
 |  |
 | ------- |
@@ -82,6 +85,7 @@ My LeetCode solutions in C++
 | [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [3945-digit-frequency-score](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Counting
@@ -150,6 +154,7 @@ My LeetCode solutions in C++
 | [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
+| [0349-intersection-of-two-arrays](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 ## Divide and Conquer
 |  |
 | ------- |
