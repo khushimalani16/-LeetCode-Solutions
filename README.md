@@ -10,6 +10,7 @@ My LeetCode solutions in C++
 | [0026-remove-duplicates-from-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0039-combination-sum](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0048-rotate-image](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0066-plus-one) |
@@ -188,4 +189,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
+## Backtracking
+|  |
+| ------- |
+| [0039-combination-sum](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0039-combination-sum) |
 <!---LeetCode Topics End-->
