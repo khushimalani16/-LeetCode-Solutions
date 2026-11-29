@@ -69,6 +69,7 @@ My LeetCode solutions in C++
 | [0507-perfect-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1518-water-bottles](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [1903-largest-odd-number-in-string](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1903-largest-odd-number-in-string) |
@@ -193,4 +194,8 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0039-combination-sum](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0039-combination-sum) |
+## Linked List
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
