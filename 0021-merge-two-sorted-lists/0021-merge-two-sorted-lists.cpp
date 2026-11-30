@@ -11,51 +11,21 @@
 class Solution {
 public:
     ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
-        ListNode*temp1=list1;
-        ListNode*temp2=list2;
-
-        ListNode*head;
-        ListNode*tail;
-
-        if(temp1==nullptr)
-        return temp2;
-        if(temp2==nullptr)
-        return temp1;
-
-        if(temp1->val <= temp2->val)
-        {
-            head=temp1;
-            tail=temp1;
-            temp1=temp1->next;
-        }
-        else
-        {
-            head=temp2;
-            tail=temp2;
-            temp2=temp2->next;
-        }
-
-         while(temp1!=nullptr && temp2!=nullptr){
-            if(temp1->val <= temp2->val){
-              tail->next=temp1;
-              temp1=temp1->next;
-            }
-            else{
-                tail->next=temp2;
-                temp2=temp2->next;
-            }
-            tail=tail->next;
-        }
-
-        if(temp1!=nullptr){
-            tail->next=temp1;            
-        }
-        else{
-            tail->next=temp2;
-        }
-
-        return head;
         
+        if(list1==nullptr)
+        return list2;
+        if(list2==nullptr)
+        return list1;
+
+        if(list1->val<=list2->val){
+            list1->next= mergeTwoLists(list1->next,list2);
+            return list1;
+        }
+
+        else{
+            list2->next= mergeTwoLists(list1,list2->next);
+            return list2;
+        }
 
 
 
@@ -87,6 +57,54 @@ public:
 //         }
 
 //         return dummy->next;
+
+
+//---------------------------------------------------------------------------------------------------------------
+//2.Approch:itterative withot dummy using head and tail
+// ListNode*temp1=list1;
+//         ListNode*temp2=list2;
+
+//         ListNode*head;
+//         ListNode*tail;
+
+//         if(temp1==nullptr)
+//         return temp2;
+//         if(temp2==nullptr)
+//         return temp1;
+
+//         if(temp1->val <= temp2->val)
+//         {
+//             head=temp1;
+//             tail=temp1;
+//             temp1=temp1->next;
+//         }
+//         else
+//         {
+//             head=temp2;
+//             tail=temp2;
+//             temp2=temp2->next;
+//         }
+
+//          while(temp1!=nullptr && temp2!=nullptr){
+//             if(temp1->val <= temp2->val){
+//               tail->next=temp1;
+//               temp1=temp1->next;
+//             }
+//             else{
+//                 tail->next=temp2;
+//                 temp2=temp2->next;
+//             }
+//             tail=tail->next;
+//         }
+
+//         if(temp1!=nullptr){
+//             tail->next=temp1;            
+//         }
+//         else{
+//             tail->next=temp2;
+//         }
+
+//         return head;
 
 // ----------------------------------------------------------------------------------------------------------------
 //1.Itterative+Dummy Node
