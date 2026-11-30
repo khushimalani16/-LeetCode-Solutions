@@ -9,39 +9,22 @@
 class Solution {
 public:
     bool hasCycle(ListNode *head) {
-        //Approch 2: Hash Set
+        ListNode*slow=head;
+        ListNode*fast=head;
 
-        unordered_set<ListNode*>v;
+        while(fast!=nullptr && fast->next!=nullptr){
+            slow=slow->next;
+            fast=fast->next->next;
 
-        ListNode*temp=head;
-
-        while(temp!=nullptr){
-            if(v.find(temp)!=v.end())
+            if(slow==fast)
             return true;
-
-            v.insert(temp);
-            temp=temp->next;
         }
 
         return false;
-
-        // Time: O(N) average
-        // Auxiliary space: O(N)
     }
 };
 
-// ListNode*slow=head;
-//         ListNode*fast=head;
 
-//         while(fast!=nullptr && fast->next!=nullptr){
-//             slow=slow->next;
-//             fast=fast->next->next;
-
-//             if(slow==fast)
-//             return true;
-//         }
-
-//         return false;
 
 //aprroch 1:Slow-fast poniter
 //traverse karte hue fast slow pe aayega hi?
@@ -56,3 +39,23 @@ public:
 
 // Time: O(N)
 // Auxiliary Space: O(1)
+
+
+//Approch 2: Hash Set
+
+        // unordered_set<ListNode*>v;
+
+        // ListNode*temp=head;
+
+        // while(temp!=nullptr){
+        //     if(v.find(temp)!=v.end())
+        //     return true;
+
+        //     v.insert(temp);
+        //     temp=temp->next;
+        // }
+
+        // return false;
+
+        // Time: O(N) average
+        // Auxiliary space: O(N)
