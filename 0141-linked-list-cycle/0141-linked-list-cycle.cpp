@@ -9,24 +9,41 @@
 class Solution {
 public:
     bool hasCycle(ListNode *head) {
-        ListNode*slow=head;
-        ListNode*fast=head;
+        //Approch 2: Hash Set
 
-        while(fast!=nullptr && fast->next!=nullptr){
-            slow=slow->next;
-            fast=fast->next->next;
+        unordered_set<ListNode*>v;
 
-            if(slow==fast)
+        ListNode*temp=head;
+
+        while(temp!=nullptr){
+            if(v.find(temp)!=v.end())
             return true;
+
+            v.insert(temp);
+            temp=temp->next;
         }
 
         return false;
+
+        // Time: O(N) average
+        // Auxiliary space: O(N)
     }
 };
 
+// ListNode*slow=head;
+//         ListNode*fast=head;
 
+//         while(fast!=nullptr && fast->next!=nullptr){
+//             slow=slow->next;
+//             fast=fast->next->next;
 
-//aprroch :Slow-fast poniter
+//             if(slow==fast)
+//             return true;
+//         }
+
+//         return false;
+
+//aprroch 1:Slow-fast poniter
 //traverse karte hue fast slow pe aayega hi?
 // Maan lo cycle length L hai.
 // Fast aur slow ke beech distance har iteration mein 1 se change hota hai.
