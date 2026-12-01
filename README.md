@@ -49,6 +49,7 @@ My LeetCode solutions in C++
 | [0088-merge-sorted-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
@@ -92,6 +93,7 @@ My LeetCode solutions in C++
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
@@ -185,6 +187,7 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0202-happy-number) |
 ## Prefix Sum
 |  |
@@ -217,6 +220,7 @@ My LeetCode solutions in C++
 | [0021-merge-two-sorted-lists](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
