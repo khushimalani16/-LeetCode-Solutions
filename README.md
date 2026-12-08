@@ -30,6 +30,7 @@ My LeetCode solutions in C++
 | [1929-concatenation-of-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Binary Search
 |  |
 | ------- |
@@ -101,6 +102,7 @@ My LeetCode solutions in C++
 | [0268-missing-number](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3945-digit-frequency-score](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3945-digit-frequency-score) |
 ## Counting
 |  |
@@ -123,6 +125,7 @@ My LeetCode solutions in C++
 | [0258-add-digits](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1518-water-bottles](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1518-water-bottles) |
 | [1929-concatenation-of-array](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1929-concatenation-of-array) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3959-check-good-integer](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3959-check-good-integer) |
 ## Number Theory
 |  |
@@ -231,6 +234,7 @@ My LeetCode solutions in C++
 | [0876-middle-of-the-linked-list](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Stack
 |  |
 | ------- |
@@ -249,4 +253,16 @@ My LeetCode solutions in C++
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/0232-implement-queue-using-stacks) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/khushimalani16/-LeetCode-Solutions/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->
